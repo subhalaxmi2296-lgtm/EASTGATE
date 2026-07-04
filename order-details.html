@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Order Details - Chennai Eastgate</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="hamburger" id="hamburgerButton" aria-label="Open menu" aria-expanded="false">☰</button>
+    <a class="brand" href="./index.html">
+      <span class="brand-mark"><img src="./company-logo.png" alt=""/></span>
+      <span class="brand-copy"><strong>CHENNAI EASTGATE</strong><span>Order details</span></span>
+    </a>
+    <nav class="nav">
+      <a href="./index.html#shop">Products</a>
+      <a href="./index.html#about">About</a>
+      <a href="./track-order.html">Track order</a>
+      <a href="./cart.html">Cart</a>
+      <a href="./wishlist.html">Wishlist</a>
+      <a href="./order-details.html">Order details</a>
+    </nav>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+      <a href="./index.html#shop">Products</a>
+      <a href="./index.html#about">About</a>
+      <a href="./track-order.html">Track order</a>
+      <a href="./cart.html">Cart</a>
+      <a href="./wishlist.html">Wishlist</a>
+      <a href="./order-details.html">Order details</a>
+    </div>
+  </nav>
+
+  <main class="page compact-page">
+    <section class="section-heading">
+      <h2>Order invoice</h2>
+      <p class="lede">View a specific order receipt, invoice, shipping, and status details.</p>
+    </section>
+    <div id="orderDetailsPage" class="panel-card">
+      <div class="empty-state">Order details placeholder. Select an order to view its details.</div>
+    </div>
+    <div class="dialog-actions" style="margin-top:16px;">
+      <button class="btn btn-secondary" id="printOrderButton" type="button">Print invoice</button>
+      <a class="btn btn-primary" href="./index.html">Back to storefront</a>
+    </div>
+  </main>
+
+  <script src="./shared.js"></script>
+  <script src="./nav.js"></script>
+  <script src="./order-details.js"></script>
+</body>
+</html>
